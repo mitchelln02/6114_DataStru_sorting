@@ -1,0 +1,9 @@
+Use the SortBenchmark.java file to run the benchmark for all of the sorting algorithms 
+Including sorting with a randomly ordered, inorder and reverse ordered input array. 
+See each individual file to see how each type of sorting works.
+    -InsertionSort.java
+    -MergeSort.java
+    -HeapSort.java
+    -QuickSort.java
+    -ModifiedQuickSort.java
+Use "javac *.java" and then "java SortBenchmark > result.csv" to get a csv file with size, sort(Reverse,Random,Sorted), algorithm, time(ms)
